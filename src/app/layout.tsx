@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import localFont from "next/font/local";
-import { SITE, SITE_URL } from "@/data/site";
+import Script from "next/script";
+import { GTM_ID, SITE, SITE_URL } from "@/data/site";
 import "./globals.css";
 
 const montserrat = localFont({
@@ -84,7 +85,25 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="fr" className={`${montserrat.variable} ${gilroyLight.variable} ${gilroyExtraBold.variable}`}>
-      <body>{children}</body>
+      <body>
+        {/* Google Tag Manager (sans JavaScript : iframe de repli) */}
+        <noscript>
+          <iframe
+            src={`https://www.googletagmanager.com/ns.html?id=${GTM_ID}`}
+            height="0"
+            width="0"
+            style={{ display: "none", visibility: "hidden" }}
+          />
+        </noscript>
+        {children}
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+dataLayer.push({'gtm.start': new Date().getTime(), event: 'gtm.js'});`}
+        </Script>
+        <Script id="gtm" strategy="afterInteractive" src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+      </body>
     </html>
   );
 }

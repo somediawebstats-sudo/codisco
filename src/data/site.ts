@@ -5,6 +5,9 @@
 
 export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.codisco-gibat.com";
 
+/* Conteneur Google Tag Manager (mesure d'audience, balises) */
+export const GTM_ID = "GTM-TRWRFRVS";
+
 export const SITE = {
   nom: "CODISCO GIBAT",
   titre: "CODISCO GIBAT | Climatisation, travaux et hygiène 3D au Congo",
