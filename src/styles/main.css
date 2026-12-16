@@ -461,7 +461,6 @@ h2 { font-size: var(--fs-h2); line-height: 1.1; }
 .socials span { font-weight: var(--fw-bold); text-transform: uppercase; color: #fff; margin-right: 6px; }
 .socials a { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: rgba(255, 255, 255, 0.08); color: #fff; font-weight: var(--fw-bold); }
 .footer-bottom { display: flex; justify-content: space-between; gap: 16px; padding-block: 24px; border-top: 1px solid rgba(255, 255, 255, 0.08); }
-.footer-bottom p:last-child { display: flex; gap: 24px; }
 
 /* ---------- Tiroir projet ---------- */
 .drawer { position: fixed; inset: 0; z-index: 80; }

@@ -21,6 +21,8 @@ function Media({ label, num, src, position }: { label: string; num: string; src?
   );
 }
 
+const VIDEO_TEINOVA = "https://www.youtube-nocookie.com/embed/rEOw4nwfnQc";
+
 const SERVICES: ServiceItem[] = [
   {
     id: "service-travaux",
@@ -59,24 +61,23 @@ const SERVICES: ServiceItem[] = [
         <Media num="02" src="/images/services/climatisation-groupe-condenseur.webp" position="78% center" label="Technicien CODISCO GIBAT intervenant sur un groupe condenseur en atelier" />
         <div className="panel-body">
           <span className="panel-tag">02 · HVAC / CVC</span>
-          <h3>Climatisation et réfrigération, de l&apos;étude à l&apos;astreinte</h3>
+          <h3>Climatisation et réfrigération, de l&apos;étude à la réalisation</h3>
           <p>Notre bureau d&apos;études en génie énergétique conçoit vos installations.</p>
           <p>
-            Nos équipes réalisent les travaux de maintenance préventive, prédictive et curative. Elles assurent le suivi et
-            la maintenance des équipements.
+            Nos équipes assurent la maintenance préventive, proactive et corrective de vos équipements, ainsi que leur
+            suivi.
           </p>
           <p><strong className="text-on-dark">Astreinte 24 h/24, 7 j/7, 365 j/an</strong></p>
           <ul className="spec-list">
             <li><strong>Systèmes eau glacée</strong> production et réseaux d&apos;eau glacée</li>
             <li><strong>Détente directe et VRV</strong> du split aux systèmes à débit variable</li>
-            <li><strong>Aéraulique et hydraulique</strong> <span className="video-ref">Installation et maintenance</span> des réseaux de gaines et de conduites</li>
+            <li><strong>Aéraulique et hydraulique</strong> <span className="video-ref">Fabrication, installation et maintenance</span> des réseaux de gaines et de conduites</li>
             <li><strong>Régulation</strong> pilotage et optimisation de vos installations</li>
             <li><strong>Cuisines professionnelles</strong> <span className="video-ref">Étude, installation et entretien</span></li>
             <li><strong>Traitement anti-marin</strong> protection des unités extérieures contre l&apos;air salin</li>
           </ul>
           <div className="highlight">
             <strong>Conteneurs frigorifiques (reefers)</strong>
-            {/* À FAIRE VALIDER PAR LE CLIENT avant mise en ligne */}
             <p>
               Partenaire des armateurs locaux, CODISCO GIBAT assure 80 à 90 % des dépannages de reefers sur le port de
               Pointe-Noire.
@@ -85,7 +86,7 @@ const SERVICES: ServiceItem[] = [
           <p className="brands">
             Compte professionnel et représentant <strong>Daikin</strong> et <strong>Mitsubishi</strong>.
           </p>
-          <VideoButton className="link-arrow" src="https://www.youtube-nocookie.com/embed/rEOw4nwfnQc" title="Robot TEINOVA">
+          <VideoButton className="link-arrow" src={VIDEO_TEINOVA} title="Robot TEINOVA">
             Voir la vidéo du robot TEINOVA <Icon name="arrow" />
           </VideoButton>
         </div>
@@ -115,7 +116,12 @@ const SERVICES: ServiceItem[] = [
             ))}
           </ul>
           <ul className="spec-list">
-            <li><strong>Gaines nettoyées par robot</strong> nettoyage et désinfection des gaines de climatisation avec notre robot TEINOVA</li>
+            <li>
+              <strong>Gaines nettoyées par robot</strong> nettoyage et désinfection des gaines de climatisation avec notre robot TEINOVA
+              <VideoButton className="link-arrow" src={VIDEO_TEINOVA} title="Robot TEINOVA">
+                Voir la vidéo du robot TEINOVA <Icon name="arrow" />
+              </VideoButton>
+            </li>
             <li><strong>Hottes et extracteurs</strong> dégraissage et nettoyage des cuisines professionnelles</li>
             <li><strong>Certificats fournis</strong> certificats de passage et de traitement remis après chaque intervention</li>
           </ul>

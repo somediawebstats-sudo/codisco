@@ -16,7 +16,7 @@ export function Hero() {
           <p className="lead">
             Travaux et maintenance générale des infrastructures, climatisation et réfrigération, hygiène 3D.
             <br />
-            CODISCO GIBAT conçoit, réalise et maintient les sites onshore et offshore, de Pointe-Noire à Brazzaville.
+            CODISCO GIBAT intervient sur les sites onshore et offshore, de Pointe-Noire à Brazzaville.
           </p>
           <ul className="hero-stats">
             <li>

@@ -55,11 +55,6 @@ export function Footer() {
         <p>
           © <CurrentYear /> CODISCO GIBAT · Réalisé par sOmedia
         </p>
-        <p>
-          {/* À rédiger : peuvent s'ouvrir dans le même tiroir que les projets */}
-          <a href="#">Mentions légales</a>
-          <a href="#">Politique de confidentialité</a>
-        </p>
       </div>
     </footer>
   );

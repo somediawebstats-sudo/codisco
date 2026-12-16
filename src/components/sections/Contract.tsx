@@ -6,7 +6,7 @@ import { Marquee } from "../ui/Marquee";
 
 const AVANTAGES = [
   { titre: "Un seul interlocuteur", texte: "Un contact, une facture, un suivi centralisé pour tous les corps de métier." },
-  { titre: "Des coûts maîtrisés", texte: "Des forfaits préventifs et curatifs, au besoin ou à la demande." },
+  { titre: "Des coûts maîtrisés", texte: "Des forfaits préventifs et correctifs, au besoin ou à la demande." },
   { titre: "Des budgets anticipés", texte: "La maintenance proactive vous aide à préparer vos budgets." },
   { titre: "Astreinte 24/7", texte: "Nos équipes interviennent jour et nuit." },
   { titre: "Rapports instantanés", texte: "Chaque intervention est consignée sur tablette et le rapport vous est transmis directement." },

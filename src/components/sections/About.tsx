@@ -24,12 +24,12 @@ export function About() {
           <p>
             Nous fournissons des services techniques de haute qualité aux installations industrielles, tertiaires et
             pétrolières, de Pointe-Noire à Brazzaville. Nos équipes d&apos;ingénieurs et de techniciens congolais
-            certifiés interviennent avec rigueur et réactivité pour assurer la continuité de vos activités.
+            interviennent avec rigueur et réactivité pour assurer la continuité de vos activités.
           </p>
           <div className="mini-cards">
             <div className="mini-card">
               <span className="mini-icon is-amber"><Icon name="badge" /></span>
-              <h3>Sécurité certifiée</h3>
+              <h3>Sécurité sur site</h3>
               <p>Respect absolu des protocoles QHSE, habilitations électriques et plans de prévention des risques industriels.</p>
             </div>
             <div className="mini-card">

@@ -4,7 +4,7 @@ export const FAQ = [
   {
     question: "Que comprend le contrat global multitechnique ?",
     reponse:
-      "Un seul contrat couvre la maintenance de vos bâtiments, de vos équipements de climatisation et de réfrigération, et l'hygiène de vos sites : entretien préventif et curatif, astreinte 24/7 et rapport transmis après chaque intervention, avec un interlocuteur unique.",
+      "Un seul contrat couvre la maintenance de vos bâtiments, de vos équipements de climatisation et de réfrigération, et l'hygiène de vos sites : entretien préventif et correctif, astreinte 24/7 et rapport transmis après chaque intervention, avec un interlocuteur unique.",
   },
   {
     question: "Intervenez-vous sur les sites offshore et les bases vie ?",
