@@ -26,6 +26,13 @@ export function Contact() {
                 </span>
               </li>
               <li>
+                <span className="info-icon"><Icon name="mail" /></span>
+                <span>
+                  <small>Email</small>
+                  <a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a>
+                </span>
+              </li>
+              <li>
                 <span className="info-icon"><Icon name="pin" /></span>
                 <span>
                   <small>Siège social</small>

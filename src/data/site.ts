@@ -25,7 +25,7 @@ export const CONTACT = {
     { affichage: "+242 06 621 38 38", lien: "+242066213838" },
     { affichage: "+242 06 621 79 79", lien: "+242066217979" },
   ],
-  // À vérifier : quel numéro est relié à WhatsApp
+  email: "contact@codisco-congo.com",
   whatsapp: "https://wa.me/242066213838",
   adresse: {
     rue: "41 avenue Jean Marie Mavoungou",

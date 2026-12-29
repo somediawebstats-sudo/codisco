@@ -73,6 +73,12 @@ const PATHS = {
       strokeLinejoin="round"
     />
   ),
+  mail: (
+    <g fill="none" stroke="currentColor" strokeWidth="2" strokeLinejoin="round">
+      <rect x="3" y="5" width="18" height="14" rx="2" />
+      <path d="M3.5 6.5L12 13l8.5-6.5" />
+    </g>
+  ),
   pin: (
     <g fill="none" stroke="currentColor" strokeWidth="2">
       <path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z" />

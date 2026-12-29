@@ -47,6 +47,7 @@ export function Footer() {
             {CONTACT.telephones.map((t) => (
               <li key={t.lien}><a href={`tel:${t.lien}`}>{t.affichage}</a></li>
             ))}
+            <li><a href={`mailto:${CONTACT.email}`}>{CONTACT.email}</a></li>
             <li><a className="footer-link-strong" href="#contact">Nous contacter →</a></li>
           </ul>
         </div>

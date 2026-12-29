@@ -26,6 +26,7 @@ const jsonLd = {
   image: `${SITE_URL}/opengraph-image`,
   description: "Travaux et maintenance des infrastructures, climatisation et réfrigération, hygiène 3D.",
   telephone: CONTACT.telephones.map((t) => t.lien),
+  email: CONTACT.email,
   address: {
     "@type": "PostalAddress",
     streetAddress: `${CONTACT.adresse.rue}, ${CONTACT.adresse.zone}`,
